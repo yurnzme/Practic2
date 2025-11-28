@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Калькулятор Викидів</string>
+    <string name="coal_amount_hint">Донецьке газове вугілля (т)</string>
+    <string name="fuel_oil_amount_hint">Високосірчистий мазут (т)</string>
+    <string name="natural_gas_amount_hint">Природний газ (м³)</string>
+    <string name="calculate_button">Розрахувати викиди</string>
+    <string name="clear_button">Очистити</string>
+    <string name="results_title">Результати розрахунків</string>
+    <string name="coal_emission">Викид вугілля: N/A</string>
+    <string name="fuel_oil_emission">Викид мазуту: N/A</string>
+    <string name="natural_gas_emission">Викид природного газу: N/A</string>
+    <string name="total_emission">Загальний викид: N/A</string>
+    <string name="calculation_success">Розрахунок виконано успішно!</string>
+    <string name="fields_cleared">Поля очищено</string>
+    <string name="error_empty_fields">Введіть хоча б одне значення</string>
+    <string name="error_calculation">Помилка розрахунку</string>
+    <string name="input_data_title">Дані про паливо</string>
+    <string name="calculator_title">Калькулятор викидів</string>
+    <string name="calculator_subtitle">Розрахунок твердих частинок</string>
+</resources>
